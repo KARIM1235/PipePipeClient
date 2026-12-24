@@ -308,6 +308,7 @@ public class MainActivity extends AppCompatActivity {
         int kioskId = 0;
 
         for (final String ks : service.getKioskList().getAvailableKiosks()) {
+            if (ks.toLowerCase().contains("live")) continue;
             drawerLayoutBinding.navigation.getMenu()
                     .add(R.id.menu_tabs_group, kioskId, 0, KioskTranslator
                             .getTranslatedKioskName(ks, this))
