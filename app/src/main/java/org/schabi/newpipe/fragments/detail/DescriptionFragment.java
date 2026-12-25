@@ -303,10 +303,7 @@ public class DescriptionFragment extends StateSaverFragment {
     }
 
     private void onTagClick(final View chip) {
-        if (getParentFragment() != null) {
-            NavigationHelper.openSearchFragment(getParentFragment().getParentFragmentManager(),
-                    streamInfo.getServiceId(), ((Chip) chip).getText().toString());
-        }
+    // Search disabled
     }
 
     private boolean onTagLongClick(final View chip) {
