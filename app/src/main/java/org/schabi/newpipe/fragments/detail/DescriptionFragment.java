@@ -303,7 +303,7 @@ public class DescriptionFragment extends StateSaverFragment {
     }
 
     private void onTagClick(final View chip) {
-    // Search disabled
+        // Search disabled
     }
 
     private boolean onTagLongClick(final View chip) {
