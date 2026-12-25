@@ -168,17 +168,6 @@ public class MainFragment extends BaseFragment
 
     @Override
     public boolean onOptionsItemSelected(final MenuItem item) {
-        if (item.getItemId() == R.id.action_search) {
-            try {
-                final int selectedServiceId = ServiceHelper.getSelectedServiceId(activity);
-                NavigationHelper.openSearchFragment(getFM(),
-                        SearchFragment.getPersistedSearchServiceId(activity, selectedServiceId),
-                        "");
-            } catch (final Exception e) {
-                ErrorUtil.showUiErrorSnackbar(this, "Opening search fragment", e);
-            }
-            return true;
-        }
         return super.onOptionsItemSelected(item);
     }
 
