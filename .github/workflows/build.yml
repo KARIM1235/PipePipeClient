@@ -7,8 +7,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          submodules: recursive
+          repository: PipePipe/PipePipeExtractor
+          path: ../PipePipeExtractor
+          ref: dev
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
